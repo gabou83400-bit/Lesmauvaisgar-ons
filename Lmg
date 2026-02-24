@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Mauvais Garçons – Bordeaux</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family: 'Inter', sans-serif;
+  background:#0d0d0d;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+h1,h2 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing:1px;
+}
+
+section {
+  padding:80px 20px;
+  text-align:center;
+}
+
+.hero {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1516450360452-9312f5463803?q=80&w=2000') center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size:48px;
+  margin:0;
+}
+
+.hero p {
+  margin:20px 0;
+  font-size:18px;
+  opacity:0.8;
+}
+
+.btn {
+  background:#8b0000;
+  padding:15px 30px;
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  border-radius:4px;
+  transition:0.3s;
+}
+
+.btn:hover {
+  background:#b30000;
+}
+
+.events {
+  background:#111;
+}
+
+.card {
+  background:#1a1a1a;
+  padding:30px;
+  margin:20px auto;
+  max-width:400px;
+  border-radius:8px;
+}
+
+.form-section {
+  background:#141414;
+}
+
+input, textarea {
+  width:90%;
+  padding:12px;
+  margin:10px 0;
+  background:#222;
+  border:none;
+  color:white;
+}
+
+footer {
+  padding:30px;
+  background:#000;
+  font-size:14px;
+  opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>LES MAUVAIS GARÇONS</h1>
+  <p>Bar. DJ. Cocktails. Nuit.<br>Bordeaux Centre</p>
+  <a href="#reservation" class="btn">Réserver maintenant</a>
+</section>
+
+<section class="events">
+  <h2>Prochaines Soirées</h2>
+  <div class="card">
+    <h3>Vendredi – DJ Set House</h3>
+    <p>Ambiance électro chic – 22h à 2h</p>
+  </div>
+  <div class="card">
+    <h3>Samedi – Party Night</h3>
+    <p>Hits & vibes – Réservation conseillée</p>
+  </div>
+</section>
+
+<section>
+  <h2>Groupes & Anniversaires</h2>
+  <p>Afterwork, EVG, anniversaire, entreprise…</p>
+  <div class="card">
+    <h3>Formule 35€</h3>
+    <p>2 cocktails + planches à partager</p>
+  </div>
+  <a href="#reservation" class="btn">Organiser ma soirée</a>
+</section>
+
+<section>
+  <h2>Nos Cocktails Signature</h2>
+  <div class="card">
+    <h3>Rouge Atlantique – 12€</h3>
+    <p>Vodka française, Bordeaux rouge, cassis, citron frais</p>
+  </div>
+</section>
+
+<section id="reservation" class="form-section">
+  <h2>Réserver une table</h2>
+  <form>
+    <input type="text" placeholder="Nom">
+    <input type="email" placeholder="Email">
+    <input type="date">
+    <input type="number" placeholder="Nombre de personnes">
+    <textarea placeholder="Message"></textarea>
+    <br>
+    <button class="btn" type="submit">Envoyer la demande</button>
+  </form>
+</section>
+
+<footer>
+  Les Mauvais Garçons – Bordeaux  
+  12€ cocktails signature  
+  © 2026
+</footer>
+
+</body>
+</html>
